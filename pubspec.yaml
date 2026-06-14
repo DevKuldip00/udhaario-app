@@ -1,0 +1,46 @@
+name: udhaario
+description: AI Expense Splitter App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.2
+  cloud_firestore: ^5.6.5
+
+  # Google Sign-In
+  google_sign_in: ^6.2.2
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Navigation
+  go_router: ^15.1.2
+
+  # Gemini AI
+  google_generative_ai: ^0.4.6
+
+  # Image Picker
+  image_picker: ^1.1.2
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.2
+
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

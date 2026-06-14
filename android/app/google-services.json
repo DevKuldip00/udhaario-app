@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "684802478130",
+    "project_id": "udhaario-466d7",
+    "storage_bucket": "udhaario-466d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684802478130:android:2fb848a7977501fab32c2b",
+        "android_client_info": {
+          "package_name": "com.example.udhaario"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "684802478130-njdcfa17kdtd09a1pf427jmb2j4fcji5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.udhaario",
+            "certificate_hash": "8683a67288aa1831a00975e9b0e93ef368532d41"
+          }
+        },
+        {
+          "client_id": "684802478130-e357knd23uku49bmg3ksguoruav3unbi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbKLTJoal_z1hkYuWh56e6LsSPQ1uKLwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "684802478130-e357knd23uku49bmg3ksguoruav3unbi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
